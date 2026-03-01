@@ -1,0 +1,20 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+ theme: {
+  extend: {
+    fontFamily: {
+      serif: ['"Playfair Display"', 'serif'],
+    },
+    colors: {
+      gold: '#dfa144',
+      dark: '#0a0a0a',
+      darker: '#050505'
+    }
+  }
+},
+  plugins: [],
+}
